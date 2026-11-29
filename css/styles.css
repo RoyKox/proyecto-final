@@ -1,0 +1,140 @@
+/* 1. Paleta y tipografías */
+:root {
+  --verde: #0f7a3d;
+  --verde-oscuro: #07210f;
+  --lima: #c8f169;
+  --alt: #f1f7f2;
+  --caja: #ffffff;
+  --bs-body-font-family: "Inter", system-ui, sans-serif;
+  --bs-link-color: #0f7a3d;
+  --bs-link-color-rgb: 15, 122, 61;
+  --bs-link-hover-color-rgb: 7, 80, 38;
+}
+[data-bs-theme="dark"] {
+  --alt: #131d18;
+  --caja: #1a2620;
+  --bs-body-bg: #0b120e;
+  --bs-link-color-rgb: 200, 241, 105;
+  --bs-link-hover-color-rgb: 226, 250, 165;
+}
+body { padding-top: 66px; font-family: var(--bs-body-font-family); }
+h1, h2, h3, .navbar-brand { font-family: "Montserrat", sans-serif; font-weight: 800; }
+
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 1rem; top: 1rem; z-index: 2000; background: var(--lima); color: #000; padding: .5rem 1rem; }
+
+/* 2. Navegación */
+.site-nav { background: var(--verde-oscuro); }
+.navbar-brand { display: flex; align-items: center; gap: .5rem; }
+.navbar-brand .marca span { color: var(--lima); }
+@media (max-width: 575.98px) { .navbar-brand { font-size: 1rem; } }
+.site-nav .nav-link { font-weight: 500; }
+.site-nav .nav-link.active, .site-nav .nav-link:hover { color: var(--lima); }
+
+/* 3. Botones */
+.btn-accent { --bs-btn-bg: var(--lima); --bs-btn-border-color: var(--lima); --bs-btn-color: #07210f;
+  --bs-btn-hover-bg: #b4e04e; --bs-btn-hover-color: #07210f; --bs-btn-hover-border-color: #b4e04e; font-weight: 600; }
+.btn-brand { --bs-btn-bg: var(--verde); --bs-btn-border-color: var(--verde); --bs-btn-color: #fff;
+  --bs-btn-hover-bg: #0a5c2d; --bs-btn-hover-color: #fff; --bs-btn-hover-border-color: #0a5c2d;
+  --bs-btn-active-bg: #0a5c2d; --bs-btn-active-color: #fff; font-weight: 600; }
+.btn-filtro { border: 2px solid var(--verde); border-radius: 50rem; font-weight: 600; }
+.btn-filtro.active, .btn-filtro:hover { background: var(--verde); border-color: var(--verde); color: #fff; }
+
+/* 4. Hero y banners */
+.hero { min-height: 78vh; display: flex; align-items: center; color: #fff; padding: 4rem 0;
+  background: linear-gradient(90deg, rgba(4,20,12,.92), rgba(4,20,12,.45)), url("../img/hero.svg") center/cover no-repeat; }
+.hero h1 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.1; }
+.hero h1 span { color: var(--lima); }
+.hero .kicker { color: var(--lima); }
+.page-banner { background: linear-gradient(120deg, var(--verde-oscuro), var(--verde)); color: #fff; padding: 3.5rem 0; }
+
+/* 5. Secciones y componentes */
+.section { padding: 4rem 0; }
+.section-alt { background: var(--alt); }
+.section-head { text-align: center; margin-bottom: 2.5rem; }
+.kicker { text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; font-weight: 600; color: var(--verde); margin-bottom: .4rem; }
+[data-bs-theme="dark"] .kicker { color: var(--lima); }
+
+.feature, .step, .aside-box { background: var(--caja); border-radius: 1rem; padding: 1.5rem; box-shadow: 0 6px 20px rgba(0,0,0,.08); }
+.feature { border-top: 4px solid var(--verde); }
+.feature-icon { font-size: 2rem; display: block; margin-bottom: .75rem; }
+.step-num { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%;
+  background: var(--lima); color: #07210f; font-weight: 800; margin-bottom: .75rem; }
+
+.stats { background: var(--verde-oscuro); color: #fff; padding: 3rem 0; }
+.stat-num { font: 800 2.75rem "Montserrat", sans-serif; color: var(--lima); margin: 0; }
+
+.carousel-item img { aspect-ratio: 2 / 1; object-fit: cover; }
+.carousel-caption { background: rgba(4,20,12,.78); border-radius: .75rem; padding: 1rem; }
+
+.program-card { overflow: hidden; border: 0; background: var(--caja); box-shadow: 0 6px 20px rgba(0,0,0,.1); transition: transform .25s, box-shadow .25s; }
+.program-card:hover { transform: translateY(-6px); box-shadow: 0 14px 30px rgba(0,0,0,.18); }
+.program-card img { aspect-ratio: 8 / 5; object-fit: cover; }
+.badge-cat { background: var(--lima); color: #07210f; }
+
+.resultado { display: block; margin-top: 1.5rem; padding: 1.25rem; border-radius: .75rem; background: var(--verde-oscuro); color: #fff; text-align: center; }
+.resultado strong { display: block; font: 800 2rem "Montserrat", sans-serif; color: var(--lima); }
+
+.accordion { --bs-accordion-active-bg: #e4f4d0; --bs-accordion-active-color: #07210f; }
+[data-bs-theme="dark"] .accordion { --bs-accordion-active-bg: #23412c; --bs-accordion-active-color: #fff; }
+
+.galeria-item { position: relative; display: block; width: 100%; padding: 0; border: 0; border-radius: .75rem; overflow: hidden; background: none; }
+.galeria-item img { width: 100%; aspect-ratio: 8 / 5; object-fit: cover; transition: transform .35s; }
+.galeria-item:hover img, .galeria-item:focus-visible img { transform: scale(1.07); }
+.galeria-item span { position: absolute; inset: auto 0 0 0; padding: .4rem .6rem; background: rgba(4,20,12,.8); color: #fff; font-size: .85rem; text-align: left; }
+
+address a { overflow-wrap: anywhere; }
+
+/* 6. Pie y botón "volver arriba" */
+.site-footer { background: var(--verde-oscuro); color: #dbe7de; padding: 3rem 0 1.5rem; }
+.site-footer a { color: #dbe7de; text-decoration: none; }
+.site-footer a:hover { color: var(--lima); }
+.btn-arriba { position: fixed; right: 1rem; bottom: 1rem; width: 3rem; height: 3rem; border: 0; border-radius: 50%;
+  background: var(--lima); color: #07210f; font-size: 1.4rem; box-shadow: 0 4px 12px rgba(0,0,0,.3);
+  opacity: 0; visibility: hidden; transition: opacity .3s; z-index: 1030; }
+.btn-arriba.visible { opacity: 1; visibility: visible; }
+
+/* 7. Media queries */
+/* Tablet y menores */
+@media (max-width: 991.98px) {
+  .site-nav .navbar-collapse { padding: .5rem 0 1rem; max-height: calc(100vh - 66px); overflow-y: auto; }
+  .hero { min-height: 65vh; }
+}
+/* Móvil (< 576px) */
+@media (max-width: 575.98px) {
+  .section { padding: 2.75rem 0; }
+  .hero { text-align: center; padding: 3rem 0; }
+  .carousel-item img { aspect-ratio: 1 / 1; }
+  .carousel-caption { left: 8%; right: 8%; }
+  .carousel-caption h3 { font-size: 1.15rem; }
+}
+/* Escritorio amplio (> 1200px) */
+@media (min-width: 1200px) {
+  .hero { min-height: 82vh; }
+  .section { padding: 5rem 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* 8. Mejoras visuales */
+.hero-chips { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 2rem 0 0; }
+.hero-chips li { border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.1); border-radius: 50rem; padding: .35rem .9rem; font-size: .9rem; }
+.section-head h2::after { content: ""; display: block; width: 64px; height: 4px; margin: .75rem auto 0; border-radius: 4px; background: var(--lima); }
+.feature-icon { display: inline-grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: 1rem; background: var(--verde); color: #fff; }
+.feature, .step { transition: transform .25s; }
+.feature:hover, .step:hover { transform: translateY(-5px); }
+.revelar { opacity: 0; translate: 0 24px; }
+.revelar.visto { opacity: 1; translate: 0 0; transition: opacity .6s, translate .6s; }
+.tabla-horarios th, .tabla-horarios td { padding: .85rem; }
+
+/* 9. Título largo de la portada */
+.hero h1 { font-size: clamp(1.9rem, 4.6vw, 3.4rem); }
+.hero h1 span { display: block; text-wrap: balance; }
+
+/* 10. Miniatura de video para la vista local */
+.video-local { display: grid; place-items: center; background: #07210f center / cover no-repeat; }
+.video-local span { background: rgba(0,0,0,.8); color: #fff; padding: .7rem 1.2rem; border-radius: 50rem; font-weight: 600; }
+
+/* 11. Encuadre del gol: mantiene visible el balón en el ángulo */
+img[src$="balon_angulo.jpg"] { object-position: 80% top; }

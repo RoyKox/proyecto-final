@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | La Pelota No Se Mancha – Academia de Fútbol</title>
+  <meta name="description" content="Academia de fútbol La Pelota No Se Mancha: programas para niños, jóvenes y adultos.">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top site-nav" data-bs-theme="dark" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="img/favicon.svg" alt="" width="36" height="36"> <span class="marca">La Pelota <span>No Se Mancha</span></span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalogo.html">Programas</a></li>
+            <li class="nav-item"><a class="nav-link" href="recursos.html">Recursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+          <button id="btnTema" type="button" class="btn btn-outline-light btn-sm ms-lg-3" aria-pressed="false">🌙 Modo oscuro</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-7">
+            <p class="kicker">Academia de fútbol formativo</p>
+            <h1>Tu juego empieza en <span>La Pelota No Se Mancha</span></h1>
+            <p class="lead">Entrenamos a niñas, niños, jóvenes y adultos con un método que une técnica, valores y pasión por el fútbol.</p>
+            <div class="d-flex flex-column flex-sm-row gap-3">
+              <a class="btn btn-accent btn-lg" href="contacto.html">Inscríbete ahora</a>
+              <a class="btn btn-outline-light btn-lg" href="catalogo.html">Explorar programas</a>
+            </div>
+            <ul class="hero-chips" aria-label="Características">
+              <li>Desde los 5 años</li><li>Fútbol femenino y mixto</li><li>Clase de prueba gratuita</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Momentos</p>
+          <h2>Así se vive el fútbol aquí</h2>
+          
+        </div>
+        <div id="carrusel" class="carousel slide shadow rounded-4 overflow-hidden" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carrusel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+            <button type="button" data-bs-target="#carrusel" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+            <button type="button" data-bs-target="#carrusel" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="img/balon_angulo.jpg" class="d-block w-100" alt="Balón entrando por el ángulo de la portería">
+              <div class="carousel-caption">
+                <h3>Define con confianza</h3>
+                <p class="d-none d-sm-block">Entrenamientos de técnica y definición para cada categoría.</p>
+                <a class="btn btn-accent btn-sm" href="catalogo.html">Ver programas</a>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="img/conos.webp" class="d-block w-100" alt="Circuito de entrenamiento con conos y balón">
+              <div class="carousel-caption">
+                <h3>Entrena con método</h3>
+                <p class="d-none d-sm-block">Sesiones planificadas con objetivos claros y seguimiento.</p>
+                <a class="btn btn-accent btn-sm" href="nosotros.html">Conoce el método</a>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="img/copa.jpg" class="d-block w-100" alt="Trofeo de campeón en un escenario iluminado">
+              <div class="carousel-caption">
+                <h3>Compite en equipo</h3>
+                <p class="d-none d-sm-block">Torneos y amistosos para aprender a ganar y a perder.</p>
+                <a class="btn btn-accent btn-sm" href="contacto.html">Quiero inscribirme</a>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carrusel" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Anterior</span></button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carrusel" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Siguiente</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Propuesta de valor</p>
+          <h2>¿Por qué entrenar con nosotros?</h2>
+          
+        </div>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <article class="feature h-100">
+              <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8l3.8 2.8-1.5 4.4H9.7l-1.5-4.4zM12 8V3M15.800 10.8l4.7-1.5M14.300 15.2l2.9 4M9.700 15.2l-2.9 4M8.200 10.8L3.500 9.3"/></svg></span>
+              <h3 class="h5">Formación integral</h3>
+              <p class="mb-0">Trabajamos técnica, táctica, preparación física y actitud en un mismo plan.</p>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <article class="feature h-100">
+              <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-4 2.7-6 6-6s6 2 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.6 0 4.2 1.8 4.2 5"/></svg></span>
+              <h3 class="h5">Grupos por edad</h3>
+              <p class="mb-0">Cada categoría aprende a su ritmo, con grupos reducidos y atención cercana.</p>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <article class="feature h-100">
+              <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.500 7.8-8 9-4.5-1.2-8-4-8-9V6z"/><path d="M8.500 12l2.5 2.500 4.5-5"/></svg></span>
+              <h3 class="h5">Entrenamiento seguro</h3>
+              <p class="mb-0">Calentamiento preventivo, hidratación y cargas adecuadas en cada sesión.</p>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <article class="feature h-100">
+              <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M4 15l5-5 4 3 7-8M15 5h5v5"/></svg></span>
+              <h3 class="h5">Progreso medible</h3>
+              <p class="mb-0">Evaluaciones periódicas para que jugadores y familias vean los avances.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container">
+        <h2 class="visually-hidden">La academia en cifras</h2>
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3"><p class="stat-num" data-contador="8">8</p><p class="mb-0">programas</p></div>
+          <div class="col-6 col-md-3"><p class="stat-num" data-contador="6">6</p><p class="mb-0">categorías por edad</p></div>
+          <div class="col-6 col-md-3"><p class="stat-num" data-contador="3">3</p><p class="mb-0">sesiones semanales máximas</p></div>
+          <div class="col-6 col-md-3"><p class="stat-num" data-contador="2">2</p><p class="mb-0">canchas de práctica</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container text-center">
+        <h2>¿Listo para saltar a la cancha?</h2>
+        <p class="mb-4">Solicita tu clase de prueba gratuita y conoce al equipo.</p>
+        <a class="btn btn-brand btn-lg" href="contacto.html">Pedir clase de prueba</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <h2 class="h5">La Pelota No Se Mancha</h2>
+          <p>Academia de fútbol formativo: técnica, valores y trabajo en equipo para todas las edades.</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h2 class="h6">Navegación</h2>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="catalogo.html">Programas</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h2 class="h6">Síguenos</h2>
+          <ul class="list-unstyled">
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr>
+      <p class="small mb-0">© <span class="anio">2026</span> La Pelota No Se Mancha.</p>
+    </div>
+  </footer>
+
+  <button id="btnArriba" type="button" class="btn-arriba" aria-label="Volver arriba">↑</button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

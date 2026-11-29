@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programas | La Pelota No Se Mancha – Academia de Fútbol</title>
+  <meta name="description" content="Ocho programas de fútbol con detalles, horarios y cotizador.">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top site-nav" data-bs-theme="dark" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="img/favicon.svg" alt="" width="36" height="36"> <span class="marca">La Pelota <span>No Se Mancha</span></span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link active" href="catalogo.html" aria-current="page">Programas</a></li>
+            <li class="nav-item"><a class="nav-link" href="recursos.html">Recursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+          <button id="btnTema" type="button" class="btn btn-outline-light btn-sm ms-lg-3" aria-pressed="false">🌙 Modo oscuro</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="page-banner">
+      <div class="container">
+        <h1>Programas de entrenamiento</h1>
+        <p class="lead mb-0">Elige el que se adapta a tu edad y objetivos.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="visually-hidden">Catálogo de programas</h2>
+        <div class="row g-4" id="listaProgramas">
+          <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+            <article class="card h-100 program-card">
+              <img src="img/infantil.jpeg" class="card-img-top" alt="Foto del programa Escuela Infantil" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <p class="mb-2"><span class="badge badge-cat">Formación</span> <span class="small text-body-secondary">5 a 9 años</span></p>
+                <h3 class="card-title h5">Escuela Infantil</h3>
+                <p class="card-text">Primeros pasos con el balón a través del juego.</p>
+                <button type="button" class="btn btn-brand mt-auto" data-bs-toggle="modal" data-bs-target="#modalPrograma"
+                  data-id="infantil" data-nombre="Escuela Infantil" data-edad="5 a 9 años" data-precio="180" data-horario="Martes y jueves, 15:00 a 16:00" data-temas="Coordinación y equilibrio|Conducción y pase básico|Juegos cooperativos">Ver detalles</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+            <article class="card h-100 program-card">
+              <img src="img/juvenil.jpg" class="card-img-top" alt="Foto del programa Formación Juvenil" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <p class="mb-2"><span class="badge badge-cat">Formación</span> <span class="small text-body-secondary">10 a 17 años</span></p>
+                <h3 class="card-title h5">Formación Juvenil</h3>
+                <p class="card-text">Perfeccionamiento técnico y comprensión del juego.</p>
+                <button type="button" class="btn btn-brand mt-auto" data-bs-toggle="modal" data-bs-target="#modalPrograma"
+                  data-id="juvenil" data-nombre="Formación Juvenil" data-edad="10 a 17 años" data-precio="220" data-horario="Lunes, miércoles y viernes, 16:00 a 17:30" data-temas="Control orientado y definición|Juego en espacios reducidos|Amistosos mensuales">Ver detalles</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+            <article class="card h-100 program-card">
+              <img src="img/portero.jpeg" class="card-img-top" alt="Foto del programa Escuela de Porteros" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <p class="mb-2"><span class="badge badge-cat">Especializado</span> <span class="small text-body-secondary">8 años en adelante</span></p>
+                <h3 class="card-title h5">Escuela de Porteros</h3>
+                <p class="card-text">Entrenamiento específico para guardar el arco.</p>
+                <button type="button" class="btn btn-brand mt-auto" data-bs-toggle="modal" data-bs-target="#modalPrograma"
+                  data-id="porteros" data-nombre="Escuela de Porteros" data-edad="8 años en adelante" data-precio="200" data-horario="Sábados, 08:00 a 10:00" data-temas="Blocaje y caídas|Juego aéreo|Salida con los pies">Ver detalles</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+            <article class="card h-100 program-card">
+              <img src="img/tactica.jpg" class="card-img-top" alt="Foto del programa Táctica y Estrategia" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <p class="mb-2"><span class="badge badge-cat">Especializado</span> <span class="small text-body-secondary">14 años en adelante</span></p>
+                <h3 class="card-title h5">Táctica y Estrategia</h3>
+                <p class="card-text">Aprende a leer el partido y a posicionarte.</p>
+                <button type="button" class="btn btn-brand mt-auto" data-bs-toggle="modal" data-bs-target="#modalPrograma"
+                  data-id="tactica" data-nombre="Táctica y Estrategia" data-edad="14 años en adelante" data-precio="160" data-horario="Viernes, 18:00 a 19:30" data-temas="Sistemas 4-3-3 y 4-4-2|Balón parado|Análisis en video">Ver detalles</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+            <article class="card h-100 program-card">
+              <img src="img/fisico.webp" class="card-img-top" alt="Foto del programa Preparación Física" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <p class="mb-2"><span class="badge badge-cat">Especializado</span> <span class="small text-body-secondary">13 años en adelante</span></p>
+                <h3 class="card-title h5">Preparación Física</h3>
+                <p class="card-text">Velocidad, resistencia y prevención de lesiones.</p>
+                <button type="button" class="btn btn-brand mt-auto" data-bs-toggle="modal" data-bs-target="#modalPrograma"
+                  data-id="fisico" data-nombre="Preparación Física" data-edad="13 años en adelante" data-precio="150" data-horario="Martes y jueves, 17:00 a 18:00" data-temas="Calentamiento FIFA 11+|Agilidad y aceleración|Fuerza con peso corporal">Ver detalles</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+            <article class="card h-100 program-card">
+              <img src="img/femenino.jpeg" class="card-img-top" alt="Foto del programa Fútbol Femenino" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <p class="mb-2"><span class="badge badge-cat">Formación</span> <span class="small text-body-secondary">8 años en adelante</span></p>
+                <h3 class="card-title h5">Fútbol Femenino</h3>
+                <p class="card-text">Un espacio propio para crecer, competir y liderar.</p>
+                <button type="button" class="btn btn-brand mt-auto" data-bs-toggle="modal" data-bs-target="#modalPrograma"
+                  data-id="femenino" data-nombre="Fútbol Femenino" data-edad="8 años en adelante" data-precio="200" data-horario="Lunes y miércoles, 17:30 a 19:00" data-temas="Técnica individual|Juego colectivo|Torneos internos">Ver detalles</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+            <article class="card h-100 program-card">
+              <img src="img/campamento.jpeg" class="card-img-top" alt="Foto del programa Campamento de Vacaciones" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <p class="mb-2"><span class="badge badge-cat">Recreativo</span> <span class="small text-body-secondary">6 a 14 años</span></p>
+                <h3 class="card-title h5">Campamento de Vacaciones</h3>
+                <p class="card-text">Dos semanas de fútbol, retos y nuevas amistades.</p>
+                <button type="button" class="btn btn-brand mt-auto" data-bs-toggle="modal" data-bs-target="#modalPrograma"
+                  data-id="vacaciones" data-nombre="Campamento de Vacaciones" data-edad="6 a 14 años" data-precio="300" data-horario="Lunes a viernes, 09:00 a 12:00 (temporada de vacaciones)" data-temas="Circuitos técnicos|Mini mundial|Actividades de integración">Ver detalles</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+            <article class="card h-100 program-card">
+              <img src="img/adultos.jpeg" class="card-img-top" alt="Foto del programa Fútbol para Adultos" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <p class="mb-2"><span class="badge badge-cat">Recreativo</span> <span class="small text-body-secondary">18 años en adelante</span></p>
+                <h3 class="card-title h5">Fútbol para Adultos</h3>
+                <p class="card-text">Juega, mantente en forma y comparte después del trabajo.</p>
+                <button type="button" class="btn btn-brand mt-auto" data-bs-toggle="modal" data-bs-target="#modalPrograma"
+                  data-id="adultos" data-nombre="Fútbol para Adultos" data-edad="18 años en adelante" data-precio="140" data-horario="Miércoles y viernes, 20:00 a 21:00" data-temas="Acondicionamiento suave|Partidos guiados|Liga interna nocturna">Ver detalles</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="horarios">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Agenda</p>
+          <h2>Horarios de la semana</h2>
+          <p class="text-body-secondary">Elige un día para ver qué grupos entrenan.</p>
+        </div>
+        <div class="d-flex flex-wrap justify-content-center gap-2 mb-3" role="group" aria-label="Filtrar horarios por día">
+          <button type="button" class="btn btn-filtro active" data-dia="todos" aria-pressed="true">Todos</button>
+          <button type="button" class="btn btn-filtro" data-dia="lun" aria-pressed="false">Lun</button>
+          <button type="button" class="btn btn-filtro" data-dia="mar" aria-pressed="false">Mar</button>
+          <button type="button" class="btn btn-filtro" data-dia="mie" aria-pressed="false">Mié</button>
+          <button type="button" class="btn btn-filtro" data-dia="jue" aria-pressed="false">Jue</button>
+          <button type="button" class="btn btn-filtro" data-dia="vie" aria-pressed="false">Vie</button>
+          <button type="button" class="btn btn-filtro" data-dia="sab" aria-pressed="false">Sáb</button>
+        </div>
+        <div class="table-responsive">
+          <table class="table table-hover align-middle tabla-horarios">
+            <thead><tr><th scope="col">Programa</th><th scope="col">Días y horario</th></tr></thead>
+            <tbody>
+              <tr data-dias="mar jue"><th scope="row">Escuela Infantil</th><td>Martes y jueves, 15:00 a 16:00</td></tr>
+              <tr data-dias="lun mie vie"><th scope="row">Formación Juvenil</th><td>Lunes, miércoles y viernes, 16:00 a 17:30</td></tr>
+              <tr data-dias="sab"><th scope="row">Escuela de Porteros</th><td>Sábados, 08:00 a 10:00</td></tr>
+              <tr data-dias="vie"><th scope="row">Táctica y Estrategia</th><td>Viernes, 18:00 a 19:30</td></tr>
+              <tr data-dias="mar jue"><th scope="row">Preparación Física</th><td>Martes y jueves, 17:00 a 18:00</td></tr>
+              <tr data-dias="lun mie"><th scope="row">Fútbol Femenino</th><td>Lunes y miércoles, 17:30 a 19:00</td></tr>
+              <tr data-dias="lun mar mie jue vie"><th scope="row">Campamento de Vacaciones</th><td>Lunes a viernes, 09:00 a 12:00 (temporada de vacaciones)</td></tr>
+              <tr data-dias="mie vie"><th scope="row">Fútbol para Adultos</th><td>Miércoles y viernes, 20:00 a 21:00</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="cotizador">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Cotizador</p>
+          <h2>Calcula tu inversión mensual</h2>
+          <p class="text-body-secondary">Precios referenciales en bolivianos (Bs).</p>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <form id="formCotizador" class="aside-box">
+              <div class="row g-3">
+                <div class="col-md-8">
+                  <label for="cPrograma" class="form-label">Programa</label>
+                  <select id="cPrograma" class="form-select">
+                    <option value="180" data-id="infantil">Escuela Infantil – Bs 180</option>
+                    <option value="220" data-id="juvenil">Formación Juvenil – Bs 220</option>
+                    <option value="200" data-id="porteros">Escuela de Porteros – Bs 200</option>
+                    <option value="160" data-id="tactica">Táctica y Estrategia – Bs 160</option>
+                    <option value="150" data-id="fisico">Preparación Física – Bs 150</option>
+                    <option value="200" data-id="femenino">Fútbol Femenino – Bs 200</option>
+                    <option value="300" data-id="vacaciones">Campamento de Vacaciones – Bs 300</option>
+                    <option value="140" data-id="adultos">Fútbol para Adultos – Bs 140</option>
+                  </select>
+                </div>
+                <div class="col-md-4">
+                  <label for="cMeses" class="form-label">Duración</label>
+                  <select id="cMeses" class="form-select">
+                    <option value="1">1 mes</option>
+                    <option value="3">3 meses (5 % de descuento)</option>
+                    <option value="6">6 meses (10 % de descuento)</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="cPersonas" class="form-label">Número de inscritos</label>
+                  <input type="number" id="cPersonas" class="form-control" min="1" max="10" value="1">
+                  <div class="form-text">Desde 2 inscritos: 5 % adicional.</div>
+                </div>
+                <div class="col-md-6 d-flex align-items-center">
+                  <div class="form-check">
+                    <input type="checkbox" id="cUniforme" class="form-check-input">
+                    <label for="cUniforme" class="form-check-label">Agregar uniforme (Bs 120 por persona)</label>
+                  </div>
+                </div>
+              </div>
+              <output id="resultado" class="resultado" aria-live="polite"></output>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal fade" id="modalPrograma" tabindex="-1" aria-labelledby="modalTitulo" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5" id="modalTitulo">Programa</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <img id="modalImg" src="img/infantil.jpeg" class="img-fluid rounded mb-3" alt="Imagen del programa seleccionado">
+            <p><strong>Edad:</strong> <span id="modalEdad"></span></p>
+            <p><strong>Horario:</strong> <span id="modalHorario"></span></p>
+            <p><strong>Mensualidad:</strong> Bs <span id="modalPrecio"></span></p>
+            <p class="mb-1"><strong>Qué aprenderás:</strong></p>
+            <ul id="modalTemas"></ul>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <a id="modalInscribir" class="btn btn-brand" href="contacto.html?programa=infantil">Inscribirme</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <h2 class="h5">La Pelota No Se Mancha</h2>
+          <p>Academia de fútbol formativo: técnica, valores y trabajo en equipo para todas las edades.</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h2 class="h6">Navegación</h2>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="catalogo.html">Programas</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h2 class="h6">Síguenos</h2>
+          <ul class="list-unstyled">
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr>
+      <p class="small mb-0">© <span class="anio">2026</span> La Pelota No Se Mancha. </p>
+    </div>
+  </footer>
+
+  <button id="btnArriba" type="button" class="btn-arriba" aria-label="Volver arriba">↑</button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
